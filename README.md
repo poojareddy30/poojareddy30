@@ -29,7 +29,7 @@ Currently, I am actively preparing for **Google Summer of Code 2026**, focusing 
 
 ## 🛠️ Tech Stack
 
-- **Languages:** Python, C, Java (basic)
+- **Languages:** Python, SQL
 - **Core Skills:** Data Structures & Algorithms, OOP, DBMS
 - **Data & ML:** Pandas, NumPy, Data Analysis, ML fundamentals
 - **Tools:** Git, GitHub, VS Code
